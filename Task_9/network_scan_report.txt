@@ -1,0 +1,9 @@
+A network vulnerability scan was performed using Nmap on a local authorized system.
+
+- The scan identified open ports and running services.
+- Service enumeration revealed active services that could be potential attack surfaces.
+- OS detection provided insight into the operating system in use.
+
+Vulnerability scanning did not exploit systems but highlighted possible misconfigurations.
+
+This task demonstrates the importance of regular network scanning to identify risks early.
